@@ -1,7 +1,6 @@
 from fastapi import FastAPI
 from pydantic import BaseModel # structure define and validation
 import joblib
-
 app=FastAPI() #inialization fast api class get pos
 
 model=joblib.load("linearmodel.pkl")
